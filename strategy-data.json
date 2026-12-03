@@ -1,6 +1,6 @@
 {
  "fed_funds": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "value": 3.89
  },
  "core_pce": {
@@ -9,15 +9,15 @@
  },
  "core_cpi": null,
  "ust10y": {
-  "date": "2026-12-01",
-  "value": 5.06
+  "date": "2026-12-02",
+  "value": 5.07
  },
  "ust30y": {
-  "date": "2026-12-01",
-  "value": 5.41
+  "date": "2026-12-02",
+  "value": 5.42
  },
  "bill3m": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "value": 4.22
  },
  "breakeven_5y5y": {
@@ -29,34 +29,34 @@
   "value": 0.8733
  },
  "ig_oas": {
-  "date": "2026-12-01",
-  "value": 0.95,
+  "date": "2026-12-02",
+  "value": 0.94,
   "tight_52w": 0.73,
-  "widening_bps": 22
+  "widening_bps": 21
  },
  "hy_oas": {
-  "date": "2026-12-01",
-  "value": 3.51,
+  "date": "2026-12-02",
+  "value": 3.48,
   "tight_52w": 2.6,
-  "widening_bps": 91
+  "widening_bps": 88
  },
  "qqq": {
   "date": "2026-12-03",
-  "close": 667.39,
+  "close": 672.16,
   "ath": 759.66,
-  "drawdown_pct": -12.1,
+  "drawdown_pct": -11.5,
   "above_200dma": false,
   "src": "massive"
  },
  "smh": {
   "date": "2026-12-03",
-  "close": 461.28,
+  "close": 469.17,
   "above_252dma": false,
   "src": "massive"
  },
  "vol": {
   "date": "2026-12-03",
-  "value": 48.1,
+  "value": 48.3,
   "kind": "QQQ 20d realized",
   "src": "massive"
  },
@@ -64,7 +64,7 @@
   "date": "2026-10-31",
   "bills_pct": 23.0
  },
- "as_of": "2026-12-03 15:22 UTC",
+ "as_of": "2026-12-03 21:49 UTC",
  "real_policy_rate": 0.63,
  "repression_on": false,
  "amber_tells": [],
