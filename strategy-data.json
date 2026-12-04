@@ -21,8 +21,8 @@
   "value": 4.22
  },
  "breakeven_5y5y": {
-  "date": "2026-12-02",
-  "value": 2.13
+  "date": "2026-12-03",
+  "value": 2.11
  },
  "term_premium": {
   "date": "2026-11-27",
@@ -64,7 +64,7 @@
   "date": "2026-10-31",
   "bills_pct": 23.0
  },
- "as_of": "2026-12-03 21:49 UTC",
+ "as_of": "2026-12-04 08:45 UTC",
  "real_policy_rate": 0.63,
  "repression_on": false,
  "amber_tells": [],
