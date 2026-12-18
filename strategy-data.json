@@ -32,16 +32,16 @@
   "value": 0.8474
  },
  "ig_oas": {
-  "date": "2026-12-16",
-  "value": 1.03,
+  "date": "2026-12-17",
+  "value": 0.99,
   "tight_52w": 0.73,
-  "widening_bps": 30
+  "widening_bps": 26
  },
  "hy_oas": {
-  "date": "2026-12-16",
-  "value": 3.89,
+  "date": "2026-12-17",
+  "value": 3.71,
   "tight_52w": 2.6,
-  "widening_bps": 129
+  "widening_bps": 111
  },
  "qqq": {
   "date": "2026-12-17",
@@ -67,7 +67,7 @@
   "date": "2026-11-30",
   "bills_pct": 23.4
  },
- "as_of": "2026-12-18 01:48 UTC",
+ "as_of": "2026-12-18 17:57 UTC",
  "real_policy_rate": 0.88,
  "repression_on": false,
  "amber_tells": [],
